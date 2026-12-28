@@ -1,5 +1,3 @@
-import os
-
 def final_price(amount: int) -> int:
     """Вернуть сумму заказа с учётом скидки (в целых рублях)."""
     if amount <= 0:
